@@ -606,33 +606,7 @@ curl -X POST http://localhost:5001/clear
 4. **查询统计**：输入 "这个月花了多少" 等问题
 5. **导出**：点击左侧 "导出 Excel" 按钮
 
----
 
-## 配置说明 (.env)
-
-```bash
-# ==================== 硅基流动 API ====================
-# API 密钥（必须）
-API_KEY=
-BASE_URL=https://api.siliconflow.cn/v1
-
-# ==================== OCR 配置 ====================
-# OCR 方式: tencent 或 siliconflow
-OCR_METHOD=tencent
-
-# OCR 视觉模型（发票识别）
-OCR_MODEL=deepseek-ai/DeepSeek-OCR
-
-# LLM 文本模型（对话和分析）
-LLM_MODEL=Pro/zai-org/GLM-4.7
-
-# ==================== 腾讯云 OCR ====================
-# 在 https://console.cloud.tencent.com/cam/capi 获取
-TENCENT_SECRET_ID=
-TENCENT_SECRET_KEY=
-```
-
----
 
 ## 支持发票类型
 
